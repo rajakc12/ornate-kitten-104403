@@ -1,0 +1,6 @@
+{
+  "name": "UPSC Mains Answer Evaluation & Mentorship",
+  "description": "A comprehensive UPSC Mains answer writing evaluation and mentorship platform. Supports upload of answers (GS and Optional), AI-assisted detailed assessment, progress tracking, live scheduler, and study resources.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
